@@ -1,8 +1,44 @@
-body { font-family: Arial, sans-serif; margin: 40px; background: #fafafa; color: #222; }
-nav a { margin-right: 16px; }
-table { border-collapse: collapse; margin: 20px 0; }
-th, td { border: 1px solid #ccc; padding: 6px 12px; text-align: left; }
-.groen { background: #dff5e1; }
-.rood { background: #fbe0e0; }
-.winnaar { font-weight: bold; font-size: 20px; }
-footer { margin-top: 40px; color: #888; font-size: 12px; }
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background: #f7f9fc;
+  color: #172335;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem max(1.25rem, calc((100% - 70rem) / 2));
+  background: #123253;
+}
+nav a { color: #e6f4ff; font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+main { width: min(100% - 2rem, 70rem); margin: 2rem auto; }
+h1, h2 { line-height: 1.2; }
+table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; background: #fff; }
+th, td { border: 1px solid #b8c5d3; padding: 0.65rem 0.8rem; text-align: left; }
+th { background: #dce8f4; }
+.groen { background: #e2f5e5; }
+.rood { background: #fbe4e4; }
+.winnaar { font-size: 1.25rem; font-weight: 700; }
+.summary { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; }
+.summary p { margin: 0.4rem 0; }
+footer { width: min(100% - 2rem, 70rem); margin: 3rem auto 1.5rem; font-size: 0.85rem; }
+button, textarea, input { font: inherit; }
+button { cursor: pointer; border: 0; border-radius: 0.35rem; padding: 0.65rem 1rem; background: #1769aa; color: #fff; font-weight: 700; }
+button:hover { background: #0e4d80; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #f4c542; outline-offset: 3px; }
+textarea { display: block; width: min(100%, 32rem); margin: 0.4rem 0 1rem; padding: 0.6rem; border: 1px solid #8394a7; border-radius: 0.3rem; }
+fieldset { display: grid; gap: 0.5rem; border: 1px solid #aebccc; border-radius: 0.4rem; margin: 1rem 0; padding: 1rem; }
+.answer-option { display: flex; align-items: center; gap: 0.65rem; width: fit-content; padding: 0.25rem; }
+.game-card { max-width: 46rem; margin: 1rem 0; padding: 1.25rem; border: 1px solid #aebccc; border-radius: 0.5rem; background: #fff; }
+.eyebrow { color: #405d79; font-weight: 700; }
+.notice { min-height: 1.5em; font-weight: 700; }
+@media (max-width: 38rem) {
+  main { width: min(100% - 1rem, 70rem); margin: 1.25rem auto; overflow-x: auto; }
+  th, td { padding: 0.5rem; }
+  nav { gap: 0.75rem; }
+}
